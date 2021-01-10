@@ -1,1 +1,1 @@
-Welcome to the MoreNote wiki!
+目前分为master分支和dev分支,目前软件正处于积极开发状态，所以代码和接口处于不稳定开发状态。
